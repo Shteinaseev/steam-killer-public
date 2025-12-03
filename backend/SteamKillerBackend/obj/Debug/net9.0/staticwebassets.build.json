@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Q7OabbfXxwvb10MQsjCDFwd7OVIcxMfRopvf98ckq1s=",
+  "Source": "SteamKillerBackend",
+  "BasePath": "_content/SteamKillerBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
